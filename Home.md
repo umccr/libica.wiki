@@ -13,6 +13,12 @@ conda install -c conda-forge notebook
 jupyter notebook
 ```
 
+## Notebooks
+
+- [notebooks/00_install_libiap.ipynb](notebooks/00_install_libiap.ipynb)
+- [notebooks/01_gds_list_volumes.ipynb](notebooks/01_gds_list_volumes.ipynb)
+- [notebooks/01_wes_list_workflows.ipynb](notebooks/01_wes_list_workflows.ipynb)
+
 ## Outputs 
 
 Please note, if you are contributing to Wiki, before commit, please clear the Jupyter Notebook outputs.
