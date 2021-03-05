@@ -1,5 +1,3 @@
-Welcome to the libiap wiki!
+Welcome to the libica wiki!
 
-Guide on how to use `libiap` to access IAP web services programmatically.
-
-- [GDS Examples](https://github.com/umccr-illumina/libiap/wiki/GDS-SDK-Example)
+Guide on how to use `libica` to access ICA web services programmatically.
