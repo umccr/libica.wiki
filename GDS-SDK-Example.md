@@ -1,18 +1,18 @@
 ### Listing files under a GDS volume
 
 ```python
-from libiap.openapi import libgds as gds
+from libica.openapi import libgds as gds
 
 
-iap_auth_token = ""  # set your token
-iap_base_url = "https://aps2.platform.illumina.com"
+ica_access_token = ""  # set your token
+ica_base_url = "https://aps2.platform.illumina.com"
 
 
 # Construct API client config object
 gds_configuration = gds.Configuration(
-    host=iap_base_url,
+    host=ica_base_url,
     api_key={
-        'Authorization': iap_auth_token
+        'Authorization': ica_access_token
     },
     api_key_prefix={
         'Authorization': "Bearer"
@@ -58,5 +58,5 @@ with gds.ApiClient(gds_configuration) as api_client:
 ```
 
 ### GDS SDK Doc
-- https://umccr-illumina.github.io/libiap/openapi/libgds/
-- https://umccr-illumina.github.io/libiap/libiap/openapi/libgds/index.html
+- https://umccr-illumina.github.io/libica/openapi/libgds/
+- https://umccr-illumina.github.io/libica/libica/openapi/libgds/index.html
