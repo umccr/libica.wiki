@@ -1,3 +1,7 @@
 Welcome to the libica wiki!
 
-Guide on how to use `libica` to access ICA web services programmatically.
+See
+- https://github.com/umccr-illumina/libica/tree/main/examples
+- https://github.com/umccr-illumina/libica/tree/main/notebooks
+- https://umccr-illumina.github.io/libica/openapi/
+- https://umccr-illumina.github.io/libica/libica/
